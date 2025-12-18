@@ -58,19 +58,20 @@ export function Header() {
             <div className="flex items-center gap-2">
               <Button
                 id="search-button"
+                
                 variant="ghost"
                 size="icon"
                 onClick={() => setSearchDialogOpen(true)}
               >
-                <Search className="h-5 w-5" />
+                <Search className="h-5 w-5 size-5" />
               </Button>
               <Link href={user ? "/account" : "/login"}>
                 <Button variant="ghost" size="icon">
-                  <User className="h-5 w-5" />
+                  <User className="h-5 w-5 size-5" />
                 </Button>
               </Link>
               <Button variant="ghost" size="icon" className="relative" onClick={() => setIsOpen(true)}>
-                <ShoppingBag className="h-5 w-5" />
+                <ShoppingBag className="h-5 w-5 size-5" />
                 {totalItems > 0 && (
                   <span className="absolute -top-1 -right-1 h-5 w-5 rounded-full bg-primary text-primary-foreground text-xs flex items-center justify-center">
                     {totalItems}
